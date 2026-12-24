@@ -1,0 +1,1665 @@
+<!doctype html>
+<html lang="es" class="splash-lock">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAMIS — Menú</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='10' fill='%230c0a08'/%3E%3Cpath d='M8 33 L20 12 L27 24 L32 16 L42 33' fill='none' stroke='%23f4ede1' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='36' cy='10' r='3' fill='%23d6402c'/%3E%3Cpath d='M7 40c5.5-4.5 11-4.5 16.5 0s11 4.5 17.5 0' fill='none' stroke='%23e8b54d' stroke-width='3.5' stroke-linecap='round'/%3E%3C/svg%3E">
+<meta name="description" content="Ramis · Cocina peruana de mercado. Ceviche, anticuchos y lomo saltado.">
+<meta name="theme-color" content="#0c0a08">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ramis">
+<meta property="og:title" content="RAMIS — Menú">
+<meta property="og:description" content="Cocina peruana de mercado: ceviche, anticuchos y lomo saltado al fuego.">
+<meta property="og:image" content="https://leche-de-monja.github.io/ramis/assets/ceviche-gemini.webp">
+<meta property="og:url" content="https://leche-de-monja.github.io/ramis/">
+<meta property="og:locale" content="es_PE">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="RAMIS — Menú">
+<meta name="twitter:description" content="Cocina peruana de mercado: ceviche, anticuchos y lomo saltado al fuego.">
+<meta name="twitter:image" content="https://leche-de-monja.github.io/ramis/assets/ceviche-gemini.webp">
+<link rel="canonical" href="https://leche-de-monja.github.io/ramis/">
+<link rel="preload" as="image" href="assets/ceviche-gemini.webp">
+<noscript><style>.dish-content,.reveal{opacity:1!important;transform:none!important}.splash{display:none!important}html{overflow:auto!important}</style></noscript>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0c0a08;
+    --ink:#f4ede1;
+    --muted:rgba(244,237,225,.72);
+    --line:rgba(244,237,225,.16);
+    --rocoto:#d6402c;
+    --aji:#e8b54d;
+    --pad:clamp(1.25rem,5vw,5rem);
+    --display:"Fraunces", Georgia, "Times New Roman", serif;
+    --body:"Inter", system-ui, -apple-system, sans-serif;
+  }
+
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:var(--body);
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  ::selection{background:var(--aji);color:#161006}
+  a{color:inherit}
+  :focus-visible{outline:2px solid var(--aji);outline-offset:3px;border-radius:4px}
+  .skip-link{
+    position:fixed;top:-4rem;left:1rem;z-index:200;
+    background:var(--aji);color:#14100a;text-decoration:none;
+    font-size:.7rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;
+    padding:.7rem 1.1rem;border-radius:100px;transition:top .25s;
+  }
+  .skip-link:focus{top:1rem}
+
+  /* ---------- grano ---------- */
+  .grain{
+    position:fixed;inset:0;z-index:60;pointer-events:none;opacity:.055;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    mix-blend-mode:overlay;
+  }
+
+  /* ---------- pantalla de carga ---------- */
+  html.splash-lock{overflow:hidden}
+  .splash{
+    position:fixed;inset:0;z-index:200;
+    display:flex;align-items:center;justify-content:center;text-align:center;
+    background:
+      radial-gradient(46rem 26rem at 50% 38%, rgba(232,181,77,.08), transparent 65%),
+      radial-gradient(60rem 30rem at 85% 110%, rgba(214,64,44,.10), transparent 60%),
+      #0c0a08;
+  }
+  .splash-mark{width:124px;height:124px;display:block;margin:0 auto}
+  .splash-name{
+    font-family:var(--display);font-weight:600;font-size:3.4rem;line-height:1;
+    letter-spacing:.1em;margin-top:1.1rem;
+  }
+  .splash-slogan{
+    font-size:.82rem;font-weight:600;letter-spacing:.34em;text-transform:uppercase;
+    color:var(--aji);margin-top:.85rem;
+  }
+  .splash-hint{
+    margin-top:2.6rem;font-size:.66rem;font-weight:600;letter-spacing:.26em;text-transform:uppercase;
+    color:var(--muted);animation:pulseHint 1.9s ease-in-out infinite;
+  }
+  @keyframes pulseHint{50%{opacity:.4;transform:translateY(5px)}}
+  @media (max-width:560px){
+    .splash-mark{width:92px;height:92px}
+    .splash-name{font-size:2.5rem}
+  }
+
+  /* ---------- header ---------- */
+  header{
+    position:fixed;inset:0 0 auto 0;z-index:40;
+    display:flex;align-items:center;gap:2rem;
+    padding:1.1rem var(--pad);
+    transition:background .4s ease, backdrop-filter .4s ease, border-color .4s ease;
+    border-bottom:1px solid transparent;
+  }
+  header.scrolled{
+    background:rgba(12,10,8,.72);
+    backdrop-filter:blur(14px);
+    -webkit-backdrop-filter:blur(14px);
+    border-bottom-color:var(--line);
+  }
+  .brand{
+    display:flex;align-items:center;gap:1rem;line-height:1;
+    text-decoration:none;letter-spacing:.06em;
+    font-family:var(--display);font-weight:600;font-size:1.7rem;
+  }
+  .brand-mark{width:58px;height:58px;flex:none}
+  .brand-text{display:flex;flex-direction:column}
+  .brand small{
+    font-family:var(--body);font-weight:500;font-size:.8rem;white-space:nowrap;
+    letter-spacing:.18em;text-transform:uppercase;color:var(--aji);
+    margin-top:.45rem;
+  }
+  header nav{display:flex;gap:1.4rem;margin-left:auto}
+  header nav a{
+    text-decoration:none;font-size:.68rem;font-weight:600;
+    letter-spacing:.22em;text-transform:uppercase;color:var(--muted);
+    transition:color .25s;
+  }
+  header nav a:hover{color:var(--ink)}
+  .bag{
+    display:inline-flex;align-items:center;gap:.55rem;
+    background:none;border:1px solid var(--line);border-radius:100px;
+    color:var(--ink);font-family:var(--body);font-size:.68rem;font-weight:600;
+    letter-spacing:.2em;text-transform:uppercase;
+    padding:.65rem 1.05rem;cursor:pointer;
+    transition:border-color .25s, background .25s;
+  }
+  .bag:hover{border-color:var(--ink);background:rgba(244,237,225,.06)}
+  .bag svg{width:15px;height:15px}
+  .bag-count{
+    display:grid;place-items:center;min-width:1.35rem;height:1.35rem;
+    border-radius:100px;background:var(--rocoto);color:#fff;
+    font-size:.62rem;letter-spacing:0;padding:0 .3rem;
+  }
+  .bag-count.bump{animation:bump .45s ease}
+  @keyframes bump{40%{transform:scale(1.45)}}
+
+  /* ---------- botón reservar ---------- */
+  .reserve{
+    display:inline-flex;align-items:center;border:0;border-radius:100px;cursor:pointer;
+    background:var(--aji);color:#14100a;
+    font-family:var(--body);font-size:.68rem;font-weight:600;
+    letter-spacing:.2em;text-transform:uppercase;
+    padding:.65rem 1.05rem;
+    transition:background .25s;
+  }
+  .reserve:hover{background:var(--ink)}
+  .lang{
+    background:none;border:1px solid var(--line);border-radius:100px;cursor:pointer;
+    color:var(--muted);font-family:var(--body);font-size:.62rem;font-weight:600;
+    letter-spacing:.18em;padding:.6rem .7rem;
+    transition:color .25s, border-color .25s;
+  }
+  .lang:hover{color:var(--ink);border-color:var(--ink)}
+
+  /* ---------- platos ---------- */
+  .dish{
+    position:relative;min-height:100vh;min-height:100svh;
+    display:flex;align-items:flex-end;overflow:hidden;
+    padding:9rem var(--pad) 11rem;
+    border-bottom:1px solid rgba(244,237,225,.07);
+  }
+  .dish-bg{
+    position:absolute;inset:-8%;z-index:0;
+    background-size:cover;background-position:center;
+    animation:kenburns 26s ease-in-out infinite alternate;
+    will-change:transform;
+  }
+  #anticuchos .dish-bg{background-position:center 58%}
+  #lomo .dish-bg{background-position:center 55%}
+  .dish:nth-child(2) .dish-bg{animation-duration:30s;animation-delay:-6s}
+  .dish:nth-child(3) .dish-bg{animation-duration:28s;animation-delay:-12s}
+  @keyframes kenburns{
+    from{transform:scale(1) translate(0,0)}
+    to{transform:scale(1.12) translate(-1.5%,-1.2%)}
+  }
+  .pres-wrap{
+    position:relative;aspect-ratio:16/9;max-width:62rem;margin:3rem auto 0;
+    border-radius:1.2rem;overflow:hidden;border:1px solid var(--line);
+    background:#171310;box-shadow:0 30px 60px rgba(0,0,0,.45);
+  }
+  .pres-wrap img,.pres-wrap video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .dish::after{
+    content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
+    background:
+      linear-gradient(to top, rgba(10,8,6,.95) 0%, rgba(10,8,6,.62) 32%, rgba(10,8,6,.18) 62%, rgba(10,8,6,.35) 100%),
+      linear-gradient(100deg, rgba(10,8,6,.55) 0%, rgba(10,8,6,0) 55%);
+  }
+  .dish-content{
+    position:relative;z-index:2;max-width:46rem;
+    opacity:0;transform:translateY(2.2rem);
+    transition:opacity .75s ease, transform .75s cubic-bezier(.2,.7,.2,1);
+  }
+  .dish.in .dish-content{opacity:1;transform:none}
+  .dish-kicker{
+    display:flex;align-items:center;gap:.9rem;
+    font-size:.64rem;font-weight:600;letter-spacing:.34em;
+    text-transform:uppercase;color:var(--aji);margin-bottom:1.2rem;
+  }
+  .dish-kicker::before{content:"";width:2.4rem;height:1px;background:var(--aji)}
+  .dish-title{
+    font-family:var(--display);font-weight:500;
+    font-size:clamp(3.4rem,9.5vw,7.5rem);
+    line-height:.92;letter-spacing:-.025em;
+  }
+  .dish-title em{
+    display:block;font-style:italic;font-weight:300;color:var(--aji);
+  }
+  .dish-desc{
+    margin-top:1.4rem;max-width:34ch;
+    font-size:clamp(.95rem,1.6vw,1.08rem);line-height:1.65;color:var(--muted);
+  }
+  .dish-row{
+    display:flex;align-items:center;gap:1.4rem;flex-wrap:wrap;
+    margin-top:2.1rem;
+  }
+  .price{
+    font-family:var(--display);font-size:1.9rem;font-weight:500;letter-spacing:.01em;
+  }
+  .size{
+    font-size:.66rem;font-weight:600;letter-spacing:.24em;text-transform:uppercase;
+    color:var(--muted);
+  }
+
+  .qty{
+    display:inline-flex;align-items:center;gap:.2rem;
+    border:1px solid var(--line);border-radius:100px;padding:.3rem;
+  }
+  .qty button{
+    width:2rem;height:2rem;border-radius:100px;border:0;cursor:pointer;
+    background:none;color:var(--ink);font-size:1.05rem;line-height:1;
+    display:grid;place-items:center;transition:background .2s;
+  }
+  .qty button:hover{background:rgba(244,237,225,.12)}
+  .qty-val{min-width:1.4rem;text-align:center;font-size:.85rem;font-weight:600;font-variant-numeric:tabular-nums}
+
+  .add{
+    display:inline-flex;align-items:center;gap:.7rem;
+    border:0;border-radius:100px;cursor:pointer;
+    background:var(--ink);color:#14100a;
+    font-family:var(--body);font-size:.72rem;font-weight:600;
+    letter-spacing:.18em;text-transform:uppercase;
+    padding:1rem 1.5rem;
+    transition:background .25s, transform .25s, gap .25s;
+  }
+  .add:hover{background:var(--aji);gap:1rem}
+  .add:active{transform:scale(.97)}
+  .add svg{width:15px;height:15px;transition:transform .25s}
+  .add:hover svg{transform:translateX(2px)}
+  .add.added{background:#3f7d4e;color:#fff}
+
+  .flavors{display:flex;gap:.55rem;flex-wrap:wrap;margin-top:1.7rem}
+  .flavor{
+    border:1px solid var(--line);border-radius:100px;background:none;
+    color:var(--muted);cursor:pointer;
+    font-family:var(--body);font-size:.66rem;font-weight:600;
+    letter-spacing:.16em;text-transform:uppercase;
+    padding:.7rem 1.05rem;
+    transition:all .25s;
+  }
+  .flavor:hover{border-color:var(--ink);color:var(--ink)}
+  .flavor.active{background:var(--rocoto);border-color:var(--rocoto);color:#fff}
+
+  .next{
+    position:absolute;right:var(--pad);bottom:9.8rem;z-index:2;
+    width:3.5rem;height:3.5rem;border-radius:100px;
+    border:1px solid var(--line);background:rgba(12,10,8,.25);
+    backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+    color:var(--ink);cursor:pointer;display:grid;place-items:center;
+    transition:background .25s, color .25s, border-color .25s, transform .25s;
+  }
+  .next:hover{background:var(--ink);color:#14100a;border-color:var(--ink);transform:translateY(3px)}
+  .next svg{width:18px;height:18px}
+  .dish-index{
+    position:absolute;top:7.6rem;right:var(--pad);z-index:2;
+    font-family:var(--display);font-style:italic;font-size:.95rem;
+    color:rgba(244,237,225,.55);
+  }
+  .dish-index::after{content:" / 04";font-style:normal;font-size:.6rem;letter-spacing:.2em;opacity:.7}
+  .special-tag{
+    position:absolute;top:6.6rem;left:var(--pad);z-index:3;
+    display:inline-flex;align-items:center;gap:.5rem;
+    background:linear-gradient(90deg,#d6402c,#b85c28);color:#fff;
+    font-size:.62rem;font-weight:600;letter-spacing:.24em;text-transform:uppercase;
+    padding:.6rem 1.05rem;border-radius:100px;
+    box-shadow:0 12px 28px rgba(214,64,44,.35);
+  }
+  .special-tag .star{color:#ffd98a;font-size:.8rem}
+
+  /* ---------- dock inferior ---------- */
+  .dock{
+    position:fixed;left:50%;bottom:1.15rem;transform:translateX(-50%);z-index:45;
+    display:flex;align-items:center;gap:.15rem;
+    background:rgba(18,15,12,.78);
+    border:1px solid var(--line);border-radius:100px;
+    padding:.4rem;
+    backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+    box-shadow:0 18px 40px rgba(0,0,0,.45);
+    max-width:calc(100vw - 2rem);
+  }
+  .dock button{
+    border:0;background:none;color:var(--muted);cursor:pointer;
+    font-family:var(--body);font-size:.62rem;font-weight:600;
+    letter-spacing:.18em;text-transform:uppercase;
+    padding:.7rem 1.05rem;border-radius:100px;white-space:nowrap;
+    transition:color .25s, background .25s;
+  }
+  .dock button:hover{color:var(--ink)}
+  .dock button.active{background:var(--ink);color:#14100a}
+
+  /* ---------- bolsa ---------- */
+  .cart{
+    position:fixed;top:4.9rem;right:var(--pad);z-index:50;
+    width:min(21.5rem,calc(100vw - 2rem));
+    max-height:calc(100dvh - 6rem);overflow-y:auto;
+    background:rgba(18,15,12,.94);
+    border:1px solid var(--line);border-radius:1.1rem;
+    padding:1.2rem 1.25rem;
+    backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);
+    box-shadow:0 30px 60px rgba(0,0,0,.55);
+    opacity:0;transform:translateY(-8px) scale(.98);pointer-events:none;
+    transition:opacity .25s, transform .25s;
+  }
+  .cart.open{opacity:1;transform:none;pointer-events:auto}
+  .cart h3{
+    font-family:var(--display);font-weight:500;font-size:1.1rem;
+    margin-bottom:.9rem;padding-right:2.1rem;display:flex;justify-content:space-between;align-items:baseline;
+  }
+  .cart h3 span{font-family:var(--body);font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+  .cart-close{
+    position:absolute;top:.7rem;right:.7rem;width:2rem;height:2rem;
+    border-radius:100px;border:1px solid var(--line);background:none;color:var(--muted);
+    cursor:pointer;font-size:.72rem;display:grid;place-items:center;transition:background .25s,color .25s;
+  }
+  .cart-close:hover{background:rgba(244,237,225,.1);color:var(--ink)}
+  .cart-lines{list-style:none;display:flex;flex-direction:column;gap:.7rem}
+  .cart-lines li{display:flex;align-items:center;gap:.6rem;font-size:.8rem;color:var(--muted)}
+  .cart-lines .li-name{flex:1;min-width:0;line-height:1.35}
+  .cart-lines .li-name b{color:var(--ink);font-weight:500}
+  .cart-lines .li-price{font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--ink)}
+  .mini-qty{display:inline-flex;align-items:center;gap:.1rem;border:1px solid var(--line);border-radius:100px;padding:.12rem;flex:none}
+  .mini-qty button{
+    width:1.5rem;height:1.5rem;border-radius:100px;border:0;background:none;color:var(--ink);
+    cursor:pointer;font-size:.9rem;display:grid;place-items:center;transition:background .2s;
+  }
+  .mini-qty button:hover{background:rgba(244,237,225,.14)}
+  .mini-qty span{min-width:1.1rem;text-align:center;font-size:.75rem;font-weight:600;font-variant-numeric:tabular-nums}
+  .li-remove{
+    flex:none;width:1.5rem;height:1.5rem;border-radius:100px;border:0;background:none;
+    color:var(--muted);cursor:pointer;font-size:.72rem;display:grid;place-items:center;transition:color .2s;
+  }
+  .li-remove:hover{color:#f08a76}
+  .cart-clear{
+    background:none;border:0;cursor:pointer;padding:0;margin-top:.7rem;
+    font-family:var(--body);font-size:.6rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--muted);text-decoration:underline;text-underline-offset:3px;transition:color .25s;
+  }
+  .cart-clear:hover{color:var(--ink)}
+  .cart-summary{margin-top:1rem;border-top:1px solid var(--line);padding-top:.8rem;display:flex;flex-direction:column;gap:.35rem}
+  .cart-summary>div{display:flex;justify-content:space-between;font-size:.74rem;color:var(--muted);font-variant-numeric:tabular-nums}
+  .delivery-note{font-size:.66rem;color:var(--aji)}
+  .cart-form{display:flex;flex-direction:column;gap:.6rem;margin-top:1.1rem}
+  .cart-form label{
+    display:flex;flex-direction:column;gap:.35rem;
+    font-size:.58rem;font-weight:600;letter-spacing:.17em;text-transform:uppercase;color:var(--muted);
+  }
+  .cart-form input,.cart-form select,.cart-form textarea{
+    background:rgba(244,237,225,.05);border:1px solid var(--line);border-radius:.55rem;
+    color:var(--ink);padding:.6rem .7rem;font-family:var(--body);font-size:.82rem;color-scheme:dark;
+  }
+  .cart-form textarea{resize:vertical;min-height:2.4rem}
+  .cart-form input:focus,.cart-form select:focus,.cart-form textarea:focus{outline:1px solid var(--aji);border-color:var(--aji)}
+  .cart-form .form-row{grid-template-columns:1fr 1fr}
+  .cart-empty{font-size:.78rem;color:var(--muted);padding:.4rem 0 .8rem}
+  .cart-total{
+    display:flex;justify-content:space-between;align-items:baseline;
+    border-top:1px solid var(--line);margin-top:1rem;padding-top:.85rem;
+    font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);
+  }
+  .cart-total strong{font-family:var(--display);font-size:1.25rem;color:var(--ink);letter-spacing:0}
+
+  /* ---------- toast ---------- */
+  .toast{
+    position:fixed;right:var(--pad);bottom:6rem;z-index:55;
+    display:flex;align-items:center;gap:.6rem;
+    background:var(--ink);color:#14100a;
+    font-size:.75rem;font-weight:500;
+    padding:.85rem 1.15rem;border-radius:100px;
+    box-shadow:0 18px 40px rgba(0,0,0,.5);
+    opacity:0;transform:translateY(12px);pointer-events:none;
+    transition:opacity .3s, transform .3s;
+  }
+  .toast.show{opacity:1;transform:none}
+  .toast svg{width:15px;height:15px;color:#2e6b3c}
+
+  /* ---------- pie ---------- */
+  footer{
+    position:relative;padding:6rem var(--pad) 8.5rem;
+    background:
+      radial-gradient(60rem 28rem at 85% 0%, rgba(214,64,44,.13), transparent 60%),
+      var(--bg);
+    overflow:hidden;
+  }
+  .ticker{
+    display:flex;gap:2.5rem;white-space:nowrap;overflow:hidden;
+    border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+    padding:1rem 0;margin-bottom:4.5rem;
+    font-family:var(--display);font-style:italic;font-size:.95rem;
+    color:rgba(244,237,225,.5);
+    mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);
+    -webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);
+  }
+  .ticker-track{display:flex;gap:2.5rem;animation:ticker 30s linear infinite}
+  @keyframes ticker{to{transform:translateX(-50%)}}
+  .footer-grid{
+    display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:3rem;
+    max-width:72rem;
+  }
+  .footer-kicker{
+    font-size:.62rem;font-weight:600;letter-spacing:.3em;text-transform:uppercase;
+    color:var(--aji);margin-bottom:1.1rem;
+  }
+  .footer-grid h2{
+    font-family:var(--display);font-weight:400;
+    font-size:clamp(2rem,4.5vw,3.4rem);line-height:1.02;letter-spacing:-.02em;
+  }
+  .footer-grid h2 em{color:var(--aji);font-style:italic}
+  .footer-grid p{font-size:.86rem;line-height:1.7;color:var(--muted);margin-top:.9rem;max-width:32ch}
+  .footer-grid a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line);transition:border-color .25s}
+  .footer-grid a:hover{border-color:var(--ink)}
+  .map-wrap{
+    margin-top:3.5rem;height:260px;border:1px solid var(--line);
+    border-radius:1rem;overflow:hidden;background:#171310;
+  }
+  .map{
+    width:100%;height:100%;border:0;display:block;
+    filter:invert(.92) hue-rotate(180deg) saturate(.55) brightness(.92) contrast(.95);
+  }
+  .credits{
+    margin-top:1rem;font-size:.62rem;letter-spacing:.08em;
+    color:rgba(244,237,225,.38);
+  }
+  .credits a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(244,237,225,.18)}
+  .credits a:hover{color:var(--muted)}
+  .baseline{
+    display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+    margin-top:5rem;padding-top:1.4rem;border-top:1px solid var(--line);
+    font-size:.64rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(244,237,225,.4);
+  }
+
+  /* ---------- secciones de contenido ---------- */
+  .section{padding:6.5rem var(--pad);border-top:1px solid var(--line)}
+  .section h2{
+    font-family:var(--display);font-weight:400;
+    font-size:clamp(2.6rem,6vw,4.6rem);line-height:1;letter-spacing:-.02em;margin-top:.9rem;
+  }
+  .section h2 em{font-style:italic;font-weight:300;color:var(--aji)}
+  .section .lead{margin-top:1.2rem;color:var(--muted);font-size:.95rem;line-height:1.75;max-width:46ch}
+
+  /* carta */
+  .carta{background:linear-gradient(180deg,#0c0a08,#110d09)}
+  .carta-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem 4.5rem;margin-top:4rem}
+  .carta-group h3{
+    font-family:var(--display);font-weight:500;font-style:italic;font-size:1.5rem;color:var(--aji);
+    padding-bottom:.8rem;border-bottom:1px solid var(--line);margin-bottom:1.3rem;
+  }
+  .carta-group ul{list-style:none;display:flex;flex-direction:column;gap:1.15rem}
+  .item-top{display:flex;align-items:baseline;gap:.8rem}
+  .item-name{font-size:.92rem;font-weight:600;letter-spacing:.02em;transition:color .25s}
+  .carta-group li:hover .item-name{color:var(--aji)}
+  .dots{flex:1;border-bottom:1px dotted rgba(244,237,225,.25);transform:translateY(-3px)}
+  .item-price{font-family:var(--display);font-size:.95rem;white-space:nowrap}
+  .item-add{
+    flex:none;width:1.9rem;height:1.9rem;border-radius:100px;
+    border:1px solid var(--line);background:none;color:var(--muted);
+    font-size:1.05rem;line-height:1;cursor:pointer;
+    display:grid;place-items:center;
+    transition:background .25s, color .25s, border-color .25s, transform .15s;
+  }
+  .item-add:hover{background:var(--ink);color:#14100a;border-color:var(--ink)}
+  .item-add:active{transform:scale(.92)}
+  .item-add.added{background:#3f7d4e;border-color:#3f7d4e;color:#fff}
+  .carta-group li p{font-size:.78rem;color:var(--muted);margin-top:.25rem;line-height:1.5}
+  .tag{
+    display:inline-block;margin-left:.45rem;vertical-align:middle;
+    font-size:.5rem;letter-spacing:.14em;text-transform:uppercase;color:var(--aji);
+    border:1px solid rgba(232,181,77,.35);border-radius:100px;padding:.15rem .45rem;
+  }
+
+  /* reseñas */
+  .stars{display:inline-flex;gap:.15rem;color:var(--aji);font-size:.9rem;letter-spacing:.15em}
+  .rating{display:flex;align-items:center;gap:.9rem;margin-top:1.2rem;font-size:.8rem;color:var(--muted);flex-wrap:wrap}
+  .review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:3.5rem}
+  .review{
+    display:flex;flex-direction:column;gap:1.1rem;
+    border:1px solid var(--line);border-radius:1.1rem;padding:1.6rem;
+    background:rgba(244,237,225,.025);
+    transition:border-color .3s, transform .3s;
+  }
+  .review:hover{border-color:rgba(244,237,225,.35);transform:translateY(-3px)}
+  .review blockquote{font-family:var(--display);font-size:1.02rem;line-height:1.55}
+  .review figcaption{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-top:auto;font-size:.7rem;color:var(--muted)}
+  .review figcaption b{font-weight:600;color:var(--ink);letter-spacing:.04em}
+  .source{
+    font-size:.52rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);
+    border:1px solid var(--line);border-radius:100px;padding:.28rem .6rem;white-space:nowrap;
+  }
+  .reviews-top{display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:end}
+  .rating-flex{display:flex;align-items:center;gap:1.2rem;margin-top:1.4rem;flex-wrap:wrap}
+  .rating-big{font-family:var(--display);font-size:3.6rem;line-height:1;font-weight:500}
+  .rating-note{font-size:.76rem;color:var(--muted);line-height:1.6;max-width:22ch}
+  .bars{display:flex;flex-direction:column;gap:.42rem;min-width:min(19rem,100%)}
+  .bar-row{display:grid;grid-template-columns:1.6rem 1fr 2.4rem;gap:.7rem;align-items:center;font-size:.72rem;color:var(--muted);font-variant-numeric:tabular-nums}
+  .bar-track{height:.45rem;border-radius:100px;background:rgba(244,237,225,.08);overflow:hidden}
+  .bar-fill{height:100%;background:var(--aji);border-radius:100px}
+  .review-head{display:flex;align-items:center;gap:.8rem}
+  .avatar{
+    width:2.6rem;height:2.6rem;flex:none;border-radius:100px;
+    background:rgba(232,181,77,.14);color:var(--aji);
+    font-family:var(--display);font-style:italic;font-size:.95rem;
+    display:grid;place-items:center;
+  }
+  .review-who{display:flex;flex-direction:column;line-height:1.3}
+  .review-who b{font-size:.82rem;font-weight:600;letter-spacing:.02em}
+  .review-who span{font-size:.68rem;color:var(--muted)}
+  .review-head .source{margin-left:auto}
+  .chip{
+    font-size:.56rem;letter-spacing:.14em;text-transform:uppercase;color:var(--aji);
+    border:1px solid rgba(232,181,77,.35);border-radius:100px;padding:.3rem .6rem;white-space:nowrap;
+  }
+  .review-cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:2.4rem}
+  .btn-ghost{
+    display:inline-flex;align-items:center;gap:.55rem;text-decoration:none;
+    border:1px solid var(--line);border-radius:100px;color:var(--ink);
+    font-size:.66rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;
+    padding:.85rem 1.3rem;transition:border-color .25s, background .25s;
+  }
+  .btn-ghost:hover{border-color:var(--ink);background:rgba(244,237,225,.06)}
+
+  /* nosotros */
+  .about{background:radial-gradient(50rem 24rem at 90% 0%, rgba(232,181,77,.07), transparent 60%)}
+  .about-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:4rem;align-items:start;margin-top:3.5rem}
+  .about-list{list-style:none;display:flex;flex-direction:column;gap:1.2rem}
+  .about-list li{display:flex;gap:1.1rem;border-top:1px solid var(--line);padding-top:1.3rem}
+  .about-list .num{font-family:var(--display);font-style:italic;color:var(--aji);font-size:.9rem;padding-top:.15rem}
+  .about-list h3{font-size:.8rem;letter-spacing:.2em;text-transform:uppercase}
+  .about-list p{font-size:.8rem;color:var(--muted);margin-top:.35rem;line-height:1.65}
+  .about-sign{
+    font-family:var(--display);font-style:italic;font-size:1.15rem;color:var(--muted);
+    margin-top:1.7rem;
+  }
+  .about-sign b{color:var(--aji);font-weight:600;letter-spacing:.06em}
+
+  /* modal reservas */
+  dialog.modal{
+    width:min(30rem,calc(100vw - 2rem));padding:0;
+    border:1px solid var(--line);border-radius:1.2rem;
+    background:#15110c;color:var(--ink);
+    box-shadow:0 40px 80px rgba(0,0,0,.6);
+  }
+  dialog.modal::backdrop{background:rgba(6,5,4,.72);backdrop-filter:blur(4px)}
+  .modal-inner{position:relative;padding:2rem 1.8rem 1.8rem}
+  .modal-close{
+    position:absolute;top:1rem;right:1rem;width:2.2rem;height:2.2rem;
+    border-radius:100px;border:1px solid var(--line);background:none;color:var(--ink);
+    cursor:pointer;font-size:.8rem;transition:background .25s;
+  }
+  .modal-close:hover{background:rgba(244,237,225,.1)}
+  .modal h3{font-family:var(--display);font-weight:500;font-size:1.9rem;margin:.4rem 0 .3rem}
+  .modal .sub{font-size:.8rem;color:var(--muted);margin-bottom:1.5rem}
+  .modal form{display:flex;flex-direction:column;gap:.9rem}
+  .modal label{
+    display:flex;flex-direction:column;gap:.4rem;
+    font-size:.6rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);
+  }
+  .form-row{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:.7rem}
+  .modal input,.modal select{
+    background:rgba(244,237,225,.05);border:1px solid var(--line);border-radius:.6rem;
+    color:var(--ink);padding:.65rem .75rem;
+    font-family:var(--body);font-size:.85rem;color-scheme:dark;
+  }
+  .modal input:focus,.modal select:focus{outline:1px solid var(--aji);border-color:var(--aji)}
+  .btn-solid{
+    display:inline-flex;align-items:center;justify-content:center;gap:.6rem;
+    border:0;border-radius:100px;background:var(--ink);color:#14100a;cursor:pointer;
+    font-family:var(--body);font-size:.7rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;
+    padding:1rem 1.4rem;margin-top:.4rem;transition:background .25s;
+  }
+  .btn-solid:hover{background:var(--aji)}
+  .btn-solid svg{width:15px;height:15px}
+  .modal .alt{font-size:.72rem;color:var(--muted);text-align:center;text-decoration:none;border-bottom:1px solid var(--line);align-self:center;padding-bottom:.15rem}
+  .modal .alt:hover{color:var(--ink)}
+
+  /* CTA de la bolsa */
+  .cart-cta{
+    width:100%;margin-top:1rem;border:0;border-radius:100px;cursor:pointer;
+    display:flex;align-items:center;justify-content:center;gap:.5rem;
+    background:var(--aji);color:#14100a;
+    font-family:var(--body);font-size:.64rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;
+    padding:.85rem 1rem;
+    transition:background .25s, opacity .25s;
+  }
+  .cart-cta:hover{background:var(--ink)}
+  .cart-cta:disabled{opacity:.35;cursor:not-allowed}
+  .cart-cta svg{width:14px;height:14px}
+
+  /* extras del pie */
+  .map-links{display:flex;gap:1.4rem;margin-top:.9rem;font-size:.64rem;letter-spacing:.16em;text-transform:uppercase}
+  .map-links a{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:.15rem;transition:color .25s}
+  .map-links a:hover{color:var(--ink)}
+  .footer-extra{
+    display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;
+    margin-top:2.5rem;padding-top:1.4rem;border-top:1px solid var(--line);
+  }
+  .socials{display:flex;gap:1.3rem;flex-wrap:wrap;align-items:center}
+  .socials :is(a,button){
+    background:none;border:0;cursor:pointer;padding:0;
+    font-family:var(--body);font-size:.64rem;font-weight:500;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--muted);text-decoration:none;transition:color .25s;
+  }
+  .socials :is(a,button):hover{color:var(--ink)}
+  .pay{display:flex;gap:.45rem;flex-wrap:wrap}
+  .pay span{
+    font-size:.55rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(244,237,225,.5);
+    border:1px solid var(--line);border-radius:100px;padding:.3rem .6rem;
+  }
+
+  /* despensa */
+  .pantry{margin-top:4rem;border-top:1px solid var(--line);padding-top:1.6rem}
+  .pantry-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+  .pantry-row span{
+    font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);
+    border:1px solid var(--line);border-radius:100px;padding:.5rem .9rem;
+  }
+
+  /* galería */
+  .gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:3.5rem}
+  .gallery-item{
+    position:relative;border-radius:1rem;overflow:hidden;aspect-ratio:4/3;cursor:zoom-in;
+    border:0;padding:0;background:#1a140f;display:block;width:100%;
+  }
+  .gallery-item img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+  .gallery-item:hover img{transform:scale(1.06)}
+  .gallery-item .cap{
+    position:absolute;left:0;right:0;bottom:0;text-align:left;
+    padding:2.2rem 1rem .9rem;font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;
+    background:linear-gradient(transparent, rgba(8,6,4,.85));
+  }
+  dialog.lightbox{
+    background:none;border:0;padding:0;max-width:min(94vw,70rem);overflow:visible;
+  }
+  dialog.lightbox::backdrop{background:rgba(6,5,4,.85);backdrop-filter:blur(6px)}
+  dialog.lightbox img{display:block;width:100%;border-radius:1rem;box-shadow:0 40px 80px rgba(0,0,0,.6)}
+  dialog.lightbox .modal-close{position:absolute;top:-2.9rem;right:0;background:rgba(12,10,8,.6)}
+
+  /* revelado */
+  .reveal{opacity:0;transform:translateY(1.6rem);transition:opacity .8s ease, transform .8s cubic-bezier(.2,.7,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+
+  /* ---------- responsive ---------- */
+  @media (max-width:800px){
+    header nav{display:none}
+    .reserve{margin-left:auto}
+    .bag{margin-left:0}
+    .dish{padding:7.5rem var(--pad) 9.5rem}
+    .dish-index{top:6.2rem}
+    .special-tag{top:6rem}
+    .next{bottom:8rem;width:3rem;height:3rem}
+    .dock button{padding:.62rem .7rem;font-size:.55rem;letter-spacing:.12em}
+    .dock{bottom:.85rem;width:calc(100vw - 1.5rem);justify-content:space-between}
+    .footer-grid{grid-template-columns:1fr;gap:2.5rem}
+    .toast{left:var(--pad);right:var(--pad);bottom:5.4rem;justify-content:center}
+    .section{padding:4.5rem var(--pad)}
+    .carta-grid{grid-template-columns:1fr;gap:2.6rem}
+    .review-grid{grid-template-columns:1fr}
+    .reviews-top{grid-template-columns:1fr;gap:2rem}
+    .about-grid{grid-template-columns:1fr;gap:2rem}
+    .form-row{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:560px){
+    .reserve{display:none}
+    .bag-label{display:none}
+    .brand{font-size:1.45rem}
+    .brand-mark{width:44px;height:44px}
+    .brand small{display:none}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .dish-bg,.ticker-track,.bag-count.bump{animation:none}
+    .pres-wrap video{display:none}
+    .splash-hint{animation:none}
+    .dish-content,.reveal{opacity:1;transform:none;transition:none}
+    html{scroll-behavior:auto}
+  }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Ramis",
+  "servesCuisine": "Peruvian",
+  "priceRange": "S/ 38 - 68",
+  "telephone": "+51 1 555 0158",
+  "email": "hola@ramis.pe",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Jr. Lima 358",
+    "addressLocality": "Azángaro",
+    "addressRegion": "Puno",
+    "addressCountry": "PE"
+  },
+  "openingHours": "Tu-Su 12:00-23:00",
+  "acceptsReservations": "True",
+  "url": "https://leche-de-monja.github.io/ramis/",
+  "inLanguage": ["es-PE", "en"],
+  "image": "https://leche-de-monja.github.io/ramis/assets/ceviche-gemini.webp"
+}
+</script>
+</head>
+<body>
+
+<a class="skip-link" href="#menu" data-en="Skip to content">Saltar al contenido</a>
+
+<div class="splash" id="splash" role="dialog" aria-label="Ramis — presentación" data-en-aria="Ramis — presentation">
+  <div class="splash-inner">
+    <svg class="splash-mark" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M8 33 L20 12 L27 24 L32 16 L42 33" stroke="#f4ede1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="36" cy="10" r="3" fill="#d6402c"/>
+      <path d="M7 40c5.5-4.5 11-4.5 16.5 0s11 4.5 17.5 0" stroke="#e8b54d" stroke-width="3" stroke-linecap="round"/>
+    </svg>
+    <div class="splash-name" aria-hidden="true">RAMIS</div>
+    <div class="splash-slogan" data-en="Tradition in every dish">Tradición en cada plato</div>
+    <div class="splash-hint" data-en="Scroll to discover">Desplázate para descubrir <span aria-hidden="true">↓</span></div>
+  </div>
+</div>
+
+<div class="grain" aria-hidden="true"></div>
+
+<header id="top">
+  <a class="brand" href="#menu" aria-label="Ramis — inicio" data-en-aria="Ramis — home">
+    <svg class="brand-mark" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M8 33 L20 12 L27 24 L32 16 L42 33" stroke="#f4ede1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="36" cy="10" r="3" fill="#d6402c"/>
+      <path d="M7 40c5.5-4.5 11-4.5 16.5 0s11 4.5 17.5 0" stroke="#e8b54d" stroke-width="3" stroke-linecap="round"/>
+    </svg>
+    <span class="brand-text">RAMIS<small data-en="Tradition in every dish">Tradición en cada plato</small></span>
+  </a>
+  <nav aria-label="Principal">
+    <a href="#menu" data-en="Menu">Menú</a>
+    <a href="#carta" data-en="Full menu">Carta</a>
+    <a href="#nosotros" data-en="About">Nosotros</a>
+    <a href="#visita" data-en="Visit">Visita</a>
+  </nav>
+  <button class="lang" id="langBtn" type="button" aria-label="Cambiar idioma" data-en-aria="Switch language">EN</button>
+  <button class="reserve" type="button" data-open-reserva data-en="Reserve">Reservar</button>
+  <button class="bag" id="bagBtn" aria-expanded="false" aria-controls="cart">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l1.5 13.5a1 1 0 0 1-1 1.1H5.5a1 1 0 0 1-1-1.1L6 7Z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/></svg>
+    <span class="bag-label" data-en="Bag">Bolsa</span>
+    <span class="bag-count" id="bagCount">0</span>
+  </button>
+</header>
+
+<aside class="cart" id="cart" aria-label="Bolsa de pedido" data-en-aria="Order bag">
+  <button type="button" class="cart-close" id="cartClose" aria-label="Cerrar" data-en-aria="Close">✕</button>
+  <h3 data-en-html="Your bag <span>Order</span>">Tu bolsa <span>Pedido</span></h3>
+  <p class="cart-empty" id="cartEmpty" data-en="You haven't added anything yet.">Todavía no agregaste nada.</p>
+  <ul class="cart-lines" id="cartLines"></ul>
+  <button type="button" class="cart-clear" id="cartClear" data-en="Clear bag" hidden>Vaciar bolsa</button>
+  <div class="cart-summary" id="cartSummary" hidden>
+    <div><span data-en="Subtotal">Subtotal</span><span id="cartSubtotal">S/ 0</span></div>
+    <div><span data-en="Delivery">Delivery</span><span id="cartDelivery">S/ 0</span></div>
+    <p class="delivery-note" id="deliveryNote" hidden></p>
+    <div class="cart-total" style="border-top:1px solid var(--line);margin-top:.3rem;padding-top:.6rem"><span data-en="Total">Total</span><strong id="cartTotal" aria-live="polite">S/ 0</strong></div>
+  </div>
+  <form class="cart-form" id="checkoutForm">
+    <label><span data-en="Full name">Nombre y apellido</span>
+      <input name="nombre" type="text" placeholder="Tu nombre" data-en-placeholder="Your name" autocomplete="name" required>
+    </label>
+    <label><span data-en="Phone">Teléfono / WhatsApp</span>
+      <input name="telefono" type="tel" placeholder="999 999 999" autocomplete="tel" required>
+    </label>
+    <div class="form-row">
+      <label><span data-en="Fulfillment">Pedido</span>
+        <select name="metodo" id="coMethod">
+          <option value="recojo" data-en="Pickup">Recojo en local</option>
+          <option value="delivery" data-en="Delivery">Delivery</option>
+        </select>
+      </label>
+      <label><span data-en="Payment">Pago</span>
+        <select name="pago" id="coPago">
+          <option value="efectivo" data-en="Cash">Efectivo</option>
+          <option value="yape-plin">Yape / Plin</option>
+          <option value="tarjeta" data-en="Card">Tarjeta</option>
+        </select>
+      </label>
+    </div>
+    <div id="addressWrap" hidden>
+      <label><span data-en="Address">Dirección</span>
+        <input name="direccion" id="coDireccion" type="text" placeholder="Calle y número" data-en-placeholder="Street and number" autocomplete="street-address">
+      </label>
+      <label style="margin-top:.6rem"><span data-en="District">Distrito</span>
+        <input name="distrito" type="text" placeholder="Azángaro" autocomplete="address-level2">
+      </label>
+    </div>
+    <label><span data-en="Notes">Notas (opcional)</span>
+      <textarea name="notas" rows="2" placeholder="Sin ají, alergias, aclaraciones…" data-en-placeholder="No chili, allergies, special requests…"></textarea>
+    </label>
+    <button class="cart-cta" id="cartWa" type="submit" disabled>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-8.4 8.4c-1.5 0-2.9-.4-4.1-1.1L3 20l1.2-5.4a8.4 8.4 0 1 1 16.8-3.1Z"/><path d="M8.8 9.2c0 3.3 2.7 6 6 6 .5 0 1-.4 1-.9v-1.1l-2-.8-.9 1a5.6 5.6 0 0 1-2.3-2.3l1-.9-.8-2H9.7c-.5 0-.9.5-.9 1Z"/></svg>
+      <span data-en="Order via WhatsApp">Pedir por WhatsApp</span>
+    </button>
+  </form>
+</aside>
+
+<main id="menu">
+
+  <!-- 01 · especial -->
+  <section class="dish" id="cancacho" data-dock="cancacho" aria-labelledby="t-cancacho">
+    <div class="dish-bg" role="img" aria-label="Cancacho puneño al horno de barro con papas nativas" data-en-aria="Puno clay-oven cancacho with native potatoes" style="background-image:url('assets/cancacho-gemini.webp')"></div>
+    <span class="special-tag"><span class="star" aria-hidden="true">★</span><span data-en="Chef's special">Plato especial de la casa</span></span>
+    <span class="dish-index" aria-hidden="true">01</span>
+    <div class="dish-content">
+      <p class="dish-kicker" data-en="From the clay oven">Del horno de barro</p>
+      <h1 class="dish-title" id="t-cancacho" data-en-html="The Cancacho<em>Clay-Oven Roast</em>">El Cancacho<em>al Horno</em></h1>
+      <p class="dish-desc" data-en="Andean lamb marinated in ají, slow-roasted in a clay oven. Golden native potatoes and grilled cheese.">Cordero andino macerado en ají, asado por horas en horno de barro. Papas nativas doradas y queso a la parrilla.</p>
+      <div class="dish-row">
+        <span class="price">S/ 68</span>
+        <span class="size" data-en="To share">Para compartir</span>
+      </div>
+      <div class="dish-row">
+        <button class="add" data-id="cancacho" data-name="El Cancacho al Horno" data-en-name="Clay-Oven Cancacho" data-price="68">
+          <span data-en="Add to order">Agregar al pedido</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+        </button>
+      </div>
+    </div>
+    <button class="next" data-next="ceviche" aria-label="Siguiente plato" data-en-aria="Next dish">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m6 13 6 6 6-6"/></svg>
+    </button>
+  </section>
+
+  <!-- 02 -->
+  <section class="dish" id="ceviche" data-dock="ceviche" aria-labelledby="t-ceviche">
+    <div class="dish-bg" role="img" aria-label="Ceviche peruano servido con choclo, camote y limón" data-en-aria="Peruvian ceviche served with corn, sweet potato and lime" style="background-image:url('assets/ceviche-gemini.webp')"></div>
+    <span class="dish-index" aria-hidden="true">02</span>
+    <div class="dish-content">
+      <p class="dish-kicker" data-en="From the sea">Del mar</p>
+      <h1 class="dish-title" id="t-ceviche" data-en-html="The Ceviche<em>Classic</em>">El Ceviche<em>Clásico</em></h1>
+      <p class="dish-desc" data-en="Fresh fish of the day. Tiger's milk, ají limo, sweet potato and choclo. Made to order, as it should be.">Pescado fresco del día. Leche de tigre, ají limo, camote y choclo. Preparado al momento, como debe ser.</p>
+      <div class="dish-row">
+        <span class="price">S/ 52</span>
+        <div class="qty" aria-label="Cantidad" data-en-aria="Quantity">
+          <button type="button" data-delta="-1" aria-label="Menos" data-en-aria="Less">−</button>
+          <span class="qty-val" id="qtyVal" aria-live="polite">1</span>
+          <button type="button" data-delta="1" aria-label="Más" data-en-aria="More">+</button>
+        </div>
+      </div>
+      <div class="dish-row">
+        <button class="add" data-name="El Ceviche" data-price="52" data-qty="1" id="addCeviche">
+          <span data-en="Add to order">Agregar al pedido</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+        </button>
+      </div>
+    </div>
+    <button class="next" data-next="anticuchos" aria-label="Siguiente plato" data-en-aria="Next dish">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m6 13 6 6 6-6"/></svg>
+    </button>
+  </section>
+
+  <!-- 03 -->
+  <section class="dish" id="anticuchos" data-dock="anticuchos" aria-labelledby="t-anticuchos">
+    <div class="dish-bg" role="img" aria-label="Anticuchos de corazón con papa dorada y choclo" data-en-aria="Beef heart skewers with golden potato and corn" style="background-image:url('assets/anticuchos-gemini.webp')"></div>
+    <span class="dish-index" aria-hidden="true">03</span>
+    <div class="dish-content">
+      <p class="dish-kicker" data-en="From the grill">De la brasa</p>
+      <h2 class="dish-title" id="t-anticuchos" data-en-html="The Anticuchos<em>of Heart</em>">Los Anticuchos<em>de Corazón</em></h2>
+      <p class="dish-desc" data-en="Beef heart marinated in ají panca, grilled. Golden potato and choclo. Four skewers.">Corazón de res marinado en ají panca, a la brasa. Papa dorada y choclo. Cuatro palitos.</p>
+      <div class="dish-row">
+        <span class="price">S/ 38</span>
+      </div>
+      <div class="dish-row">
+        <button class="add" data-name="Los Anticuchos" data-en-name="The Anticuchos" data-price="38" data-id="anticuchos">
+          <span data-en="Add to order">Agregar al pedido</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+        </button>
+      </div>
+    </div>
+    <button class="next" data-next="lomo" aria-label="Siguiente plato" data-en-aria="Next dish">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m6 13 6 6 6-6"/></svg>
+    </button>
+  </section>
+
+  <!-- 04 -->
+  <section class="dish" id="lomo" data-dock="lomo" aria-labelledby="t-lomo">
+    <div class="dish-bg" role="img" aria-label="Lomo saltado con arroz blanco y papas fritas" data-en-aria="Lomo saltado with white rice and french fries" style="background-image:url('assets/lomo-gemini.webp')"></div>
+    <span class="dish-index" aria-hidden="true">04</span>
+    <div class="dish-content">
+      <p class="dish-kicker" data-en="From the wok">Del wok</p>
+      <h2 class="dish-title" id="t-lomo" data-en-html="The Wok<em>Criollo</em>">El Wok<em>Criollo</em></h2>
+      <p class="dish-desc" data-en="Lomo saltado over high heat. Red onion, tomato, french fries and white rice.">Lomo saltado al fuego alto. Cebolla roja, tomate, papas fritas y arroz blanco.</p>
+      <div class="dish-row">
+        <span class="price">S/ 58</span>
+        <span class="size">8 oz</span>
+      </div>
+      <div class="flavors" role="group" aria-label="Elige tu ají" data-en-aria="Choose your chili">
+        <button type="button" class="flavor active" data-flavor="Ají amarillo">Ají amarillo</button>
+        <button type="button" class="flavor" data-flavor="Ají panca">Ají panca</button>
+        <button type="button" class="flavor" data-flavor="Rocoto">Rocoto</button>
+      </div>
+      <div class="dish-row">
+        <button class="add" data-name="El Wok Criollo" data-price="58" id="addLomo">
+          <span data-en="Add to order">Agregar al pedido</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+        </button>
+      </div>
+    </div>
+    <button class="next" data-top aria-label="Volver arriba" data-en-aria="Back to top">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="m6 11 6-6 6 6"/></svg>
+    </button>
+  </section>
+  <!-- carta -->
+  <section class="section carta" id="carta">
+    <div class="section-head reveal">
+      <p class="footer-kicker" data-en="The menu">La carta</p>
+      <h2 data-en-html="More from <em>the house.</em>">Más de <em>la casa.</em></h2>
+      <p class="lead" data-en="What you see above are our classics. The full menu changes with the market: if it's there, it's there.">Arriba están nuestros clásicos. La carta completa cambia con el mercado: si hay, hay.</p>
+    </div>
+    <div class="carta-grid">
+      <div class="carta-group reveal">
+        <h3 data-en="Starters">Entradas</h3>
+        <ul>
+          <li>
+            <div class="item-top"><span class="item-name" data-en="Limeño causa">Causa limeña</span><span class="dots"></span><span class="item-price">S/ 32</span>
+            <button type="button" class="item-add" data-id="causa-limena" data-name="Causa limeña" data-en-name="Limeño causa" data-price="32" aria-label="Agregar Causa limeña" data-en-aria="Add Limeño causa">+</button></div>
+            <p data-en="Yellow potato, ají amarillo, chicken and avocado.">Papa amarilla, ají amarillo, pollo y palta.</p>
+          </li>
+          <li>
+            <div class="item-top"><span class="item-name">Ají de gallina</span><span class="dots"></span><span class="item-price">S/ 36</span>
+            <button type="button" class="item-add" data-id="aji-de-gallina" data-name="Ají de gallina" data-en-name="Ají de gallina" data-price="36" aria-label="Agregar Ají de gallina" data-en-aria="Add Ají de gallina">+</button></div>
+            <p data-en="Shredded chicken in ají amarillo cream, potato and olive.">Crema de ají amarillo, pollo deshilachado, papa y aceituna.</p>
+          </li>
+          <li>
+            <div class="item-top"><span class="item-name" data-en="Crispy fish">Chicharrón de pescado</span><span class="dots"></span><span class="item-price">S/ 34</span>
+            <button type="button" class="item-add" data-id="chicharron-de-pescado" data-name="Chicharrón de pescado" data-en-name="Crispy fish" data-price="34" aria-label="Agregar Chicharrón de pescado" data-en-aria="Add Crispy fish">+</button></div>
+            <p data-en="Fish of the day, criolla salsa and fried cassava.">Pescado del día, salsa criolla y yuca frita.</p>
+          </li>
+          <li>
+            <div class="item-top"><span class="item-name" data-en-html="Andean quinoa <span class='tag'>V</span>">Quinoa andina <span class="tag">V</span></span><span class="dots"></span><span class="item-price">S/ 28</span>
+            <button type="button" class="item-add" data-id="v-quinoa-andina-v" data-name="V&quot;&gt;Quinoa andina V" data-en-name="V&quot;&gt;Quinoa andina V" data-price="28" aria-label="Agregar V&quot;&gt;Quinoa andina V" data-en-aria="Add V&quot;&gt;Quinoa andina V">+</button></div>
+            <p data-en="Crispy quinoa, fresh cheese, herbs and lime.">Quinoa crocante, queso fresco, hierbas y limón.</p>
+          </li>
+        </ul>
+      </div>
+      <div class="carta-group reveal">
+        <h3 data-en="Mains">Fondos</h3>
+        <ul>
+          <li>
+            <div class="item-top"><span class="item-name" data-en="Duck rice">Arroz con pato</span><span class="dots"></span><span class="item-price">S/ 56</span>
+            <button type="button" class="item-add" data-id="arroz-con-pato" data-name="Arroz con pato" data-en-name="Duck rice" data-price="56" aria-label="Agregar Arroz con pato" data-en-aria="Add Duck rice">+</button></div>
+            <p data-en="Confit duck, cilantro rice and criolla salsa.">Pato confitado, arroz al culantro y salsa criolla.</p>
+          </li>
+          <li>
+            <div class="item-top"><span class="item-name" data-en="Andean trout">Trucha andina</span><span class="dots"></span><span class="item-price">S/ 54</span>
+            <button type="button" class="item-add" data-id="trucha-andina" data-name="Trucha andina" data-en-name="Andean trout" data-price="54" aria-label="Agregar Trucha andina" data-en-aria="Add Andean trout">+</button></div>
+            <p data-en="Grilled trout, native potatoes and huacatay ají.">Trucha a la parrilla, papas nativas y ají de huacatay.</p>
+          </li>
+          <li>
+            <div class="item-top"><span class="item-name" data-en="Beef seco">Seco de res</span><span class="dots"></span><span class="item-price">S/ 52</span>
+            <button type="button" class="item-add" data-id="seco-de-res" data-name="Seco de res" data-en-name="Beef seco" data-price="52" aria-label="Agregar Seco de res" data-en-aria="Add Beef seco">+</button></div>
+            <p data-en="Cilantro beef stew with beans and white rice.">Guiso al cilantro con frejoles y arroz blanco.</p>
+          </li>
+          <li>
+            <div class="item-top"><span class="item-name" data-en="Stir-fried noodles">Tallarín saltado</span><span class="dots"></span><span class="item-price">S/ 46</span>
+            <button type="button" class="item-add" data-id="tallarin-saltado" data-name="Tallarín saltado" data-en-name="Stir-fried noodles" data-price="46" aria-label="Agregar Tallarín saltado" data-en-aria="Add Stir-fried noodles">+</button></div>
+            <p data-en="Wok noodles with beef, onion and tomato.">Fideos al wok con lomo, cebolla y tomate.</p>
+          </li>
+          <li>
+            <div class="item-top"><span class="item-name" data-en-html="Tacu tacu <span class='tag'>V</span>">Tacu tacu <span class="tag">V</span></span><span class="dots"></span><span class="item-price">S/ 42</span>
+            <button type="button" class="item-add" data-id="v-tacu-tacu-v" data-name="V&quot;&gt;Tacu tacu V" data-en-name="V&quot;&gt;Tacu tacu V" data-price="42" aria-label="Agregar V&quot;&gt;Tacu tacu V" data-en-aria="Add V&quot;&gt;Tacu tacu V">+</button></div>
+            <p data-en="Sautéed rice and beans, sweet plantain and egg.">Arroz y frejol salteados, plátano maduro y huevo.</p>
+          </li>
+        </ul>
+      </div>
+      <div class="carta-group reveal">
+        <h3 data-en="Desserts">Postres</h3>
+        <ul>
+          <li>
+            <div class="item-top"><span class="item-name" data-en="Limeño suspiro">Suspiro a la limeña</span><span class="dots"></span><span class="item-price">S/ 22</span>
+            <button type="button" class="item-add" data-id="suspiro-a-la-limena" data-name="Suspiro a la limeña" data-en-name="Limeño suspiro" data-price="22" aria-label="Agregar Suspiro a la limeña" data-en-aria="Add Limeño suspiro">+</button></div>
+            <p data-en="Manjar blanco, port meringue and cinnamon.">Manjar blanco, merengue al oporto y canela.</p>
+          </li>
+          <li>
+            <div class="item-top"><span class="item-name" data-en="Picarones">Picarones con chancaca</span><span class="dots"></span><span class="item-price">S/ 20</span>
+            <button type="button" class="item-add" data-id="picarones-con-chancaca" data-name="Picarones con chancaca" data-en-name="Picarones" data-price="20" aria-label="Agregar Picarones con chancaca" data-en-aria="Add Picarones">+</button></div>
+            <p data-en="Fried squash and sweet potato doughnuts, chancaca syrup.">Zapallo y camote fritos, miel de chancaca.</p>
+          </li>
+          <li>
+            <div class="item-top"><span class="item-name" data-en="Purple mazamorra">Mazamorra morada</span><span class="dots"></span><span class="item-price">S/ 18</span>
+            <button type="button" class="item-add" data-id="mazamorra-morada" data-name="Mazamorra morada" data-en-name="Purple mazamorra" data-price="18" aria-label="Agregar Mazamorra morada" data-en-aria="Add Purple mazamorra">+</button></div>
+            <p data-en="Purple corn, fruit and cinnamon.">Maíz morado, frutas y canela.</p>
+          </li>
+          <li>
+            <div class="item-top"><span class="item-name" data-en="Caramel custard">Crema volteada</span><span class="dots"></span><span class="item-price">S/ 18</span>
+            <button type="button" class="item-add" data-id="crema-volteada" data-name="Crema volteada" data-en-name="Caramel custard" data-price="18" aria-label="Agregar Crema volteada" data-en-aria="Add Caramel custard">+</button></div>
+            <p data-en="Milk flan with dark caramel.">Flan de leche con caramelo oscuro.</p>
+          </li>
+        </ul>
+      </div>
+      <div class="carta-group reveal">
+        <h3 data-en="Drinks">Bebidas</h3>
+        <ul>
+          <li>
+            <div class="item-top"><span class="item-name">Chicha morada</span><span class="dots"></span><span class="item-price">S/ 16</span>
+            <button type="button" class="item-add" data-id="chicha-morada" data-name="Chicha morada" data-en-name="Chicha morada" data-price="16" aria-label="Agregar Chicha morada" data-en-aria="Add Chicha morada">+</button></div>
+            <p data-en="Iced pitcher, purple corn and fruit.">Jarra helada, maíz morado y frutas.</p>
+          </li>
+          <li>
+            <div class="item-top"><span class="item-name">Pisco sour</span><span class="dots"></span><span class="item-price">S/ 28</span>
+            <button type="button" class="item-add" data-id="pisco-sour" data-name="Pisco sour" data-en-name="Pisco sour" data-price="28" aria-label="Agregar Pisco sour" data-en-aria="Add Pisco sour">+</button></div>
+            <p data-en="Quebranta pisco, lime, syrup and Angostura bitters.">Pisco quebranta, limón, jarabe y amargo de Angostura.</p>
+          </li>
+          <li>
+            <div class="item-top"><span class="item-name">Chilcano de pisco</span><span class="dots"></span><span class="item-price">S/ 24</span>
+            <button type="button" class="item-add" data-id="chilcano-de-pisco" data-name="Chilcano de pisco" data-en-name="Chilcano de pisco" data-price="24" aria-label="Agregar Chilcano de pisco" data-en-aria="Add Chilcano de pisco">+</button></div>
+            <p data-en="Pisco, ginger ale, lime and mint.">Pisco, ginger ale, limón y hierbabuena.</p>
+          </li>
+          <li>
+            <div class="item-top"><span class="item-name" data-en="Mint lemonade">Limonada de hierbabuena</span><span class="dots"></span><span class="item-price">S/ 12</span>
+            <button type="button" class="item-add" data-id="limonada-de-hierbabuena" data-name="Limonada de hierbabuena" data-en-name="Mint lemonade" data-price="12" aria-label="Agregar Limonada de hierbabuena" data-en-aria="Add Mint lemonade">+</button></div>
+            <p data-en="Lime, fresh mint and ice.">Limón, menta fresca y hielo.</p>
+          </li>
+          <li>
+            <div class="item-top"><span class="item-name" data-en="Inca Kola / soda">Inca Kola / gaseosa</span><span class="dots"></span><span class="item-price">S/ 8</span>
+            <button type="button" class="item-add" data-id="inca-kola-gaseosa" data-name="Inca Kola / gaseosa" data-en-name="Inca Kola / soda" data-price="8" aria-label="Agregar Inca Kola / gaseosa" data-en-aria="Add Inca Kola / soda">+</button></div>
+            <p data-en="Ice cold, of course.">Helada, por supuesto.</p>
+          </li>
+          <li>
+            <div class="item-top"><span class="item-name" data-en="Brewed coffee">Café pasado</span><span class="dots"></span><span class="item-price">S/ 8</span>
+            <button type="button" class="item-add" data-id="cafe-pasado" data-name="Café pasado" data-en-name="Brewed coffee" data-price="8" aria-label="Agregar Café pasado" data-en-aria="Add Brewed coffee">+</button></div>
+            <p data-en="Highland Peruvian coffee.">Café peruano de altura.</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- nosotros -->
+  <section class="section about" id="nosotros">
+    <div class="about-grid">
+      <div class="reveal">
+        <p class="footer-kicker" data-en="About us">Nosotros</p>
+        <h2 data-en-html="Fire, ají<br>and <em>altitude.</em>">Fuego, ají<br>y <em>altura.</em></h2>
+        <p class="lead" data-en="Ramis was born on an Azángaro corner with a simple idea: cook like home, but with the fire of a proper market kitchen. Local trout, native potatoes, quinoa and fresh chilies, plus a wok that never rests.">Ramis nació en una esquina de Azángaro con una idea simple: cocinar como en casa, pero con el fuego de una buena cocina de mercado. Trucha de la zona, papas nativas, quinua y ajíes frescos, con un wok que no descansa.</p>
+        <p class="lead" data-en="Every morning we go to the market. If it isn't fresh, it doesn't leave the kitchen. Tradition in every dish: recipes made to order, no shortcuts.">Cada mañana vamos al mercado. Lo que no está fresco, no sale a la mesa. Tradición en cada plato: recetas al momento, sin atajos.</p>
+        <p class="about-sign" data-en-html="— The kitchen at <b>RAMIS</b>">— La cocina de <b>RAMIS</b></p>
+      </div>
+      <ol class="about-list">
+        <li class="reveal"><span class="num">01</span><div><h3 data-en="Market">Mercado</h3><p data-en="Trout, native potatoes and vegetables hand-picked every morning at Azángaro's market.">Trucha, papas nativas y vegetales elegidos a mano cada mañana en el mercado de Azángaro.</p></div></li>
+        <li class="reveal"><span class="num">02</span><div><h3 data-en="Fire">Fuego</h3><p data-en="High-heat wok and charcoal grill, made to order: nothing leaves cold or rushed.">Wok a fuego alto y brasa de carbón, al momento: nada sale frío ni con prisa.</p></div></li>
+        <li class="reveal"><span class="num">03</span><div><h3>Ají</h3><p data-en="Amarillo, panca and rocoto: the pantry that taught us to cook with Andean character.">Amarillo, panca y rocoto: la despensa que nos enseña a cocinar con carácter andino.</p></div></li>
+        <li class="reveal"><span class="num">04</span><div><h3 data-en="Altitude">Altura</h3><p data-en="At over 3,800 m, cooking is different: fire, timing and flavor adapt to the Puno highlands.">A más de 3 800 m s. n. m. cocinar es distinto: el fuego, los tiempos y el sabor se adaptan a la altura puneña.</p></div></li>
+      </ol>
+    </div>
+    <div class="pres-wrap reveal">
+      <img src="assets/laguna-arapa.webp" alt="Laguna de Arapa en el altiplano puneño, Azángaro" loading="lazy">
+      <video id="heroVideo" autoplay muted loop playsinline controls preload="metadata" poster="assets/laguna-arapa.webp" aria-label="Video de presentación de Ramis" data-en-aria="Ramis presentation video">
+        <source src="assets/presentacion.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="pantry reveal">
+      <p class="footer-kicker" data-en="Our pantry">Nuestra despensa</p>
+      <div class="pantry-row">
+        <span>Pisco · Ica</span>
+        <span>Chicha de jora · Cusco</span>
+        <span data-en="Chilies · Huacho">Ajíes · Huacho</span>
+        <span data-en="Coffee · Chanchamayo">Café · Chanchamayo</span>
+        <span>Cacao · San Martín</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- reseñas -->
+  <section class="section reviews" id="resenas">
+    <div class="reviews-top">
+      <div class="section-head reveal">
+        <p class="footer-kicker" data-en="Reviews">Reseñas</p>
+        <h2 data-en-html="What people say <em>about us.</em>">Lo que dicen <em>de nosotros.</em></h2>
+        <div class="rating-flex">
+          <span class="rating-big">4.9</span>
+          <div>
+            <span class="stars" role="img" aria-label="4.9 de 5 estrellas" data-en-aria="4.9 out of 5 stars">★★★★★</span>
+            <p class="rating-note" data-en="327 reviews on Google and Tripadvisor">327 reseñas en Google y Tripadvisor</p>
+          </div>
+        </div>
+      </div>
+      <div class="bars reveal" aria-hidden="true">
+        <div class="bar-row"><span>5★</span><span class="bar-track"><span class="bar-fill" style="display:block;width:92%"></span></span><span>92%</span></div>
+        <div class="bar-row"><span>4★</span><span class="bar-track"><span class="bar-fill" style="display:block;width:6%"></span></span><span>6%</span></div>
+        <div class="bar-row"><span>3★</span><span class="bar-track"><span class="bar-fill" style="display:block;width:1%"></span></span><span>1%</span></div>
+        <div class="bar-row"><span>2★</span><span class="bar-track"><span class="bar-fill" style="display:block;width:0%"></span></span><span>0%</span></div>
+        <div class="bar-row"><span>1★</span><span class="bar-track"><span class="bar-fill" style="display:block;width:1%"></span></span><span>1%</span></div>
+      </div>
+    </div>
+    <div class="review-grid">
+      <figure class="review reveal">
+        <div class="review-head">
+          <span class="avatar" aria-hidden="true">L</span>
+          <span class="review-who"><b>Lucía M.</b><span>Puno</span></span>
+          <span class="source">Google</span>
+        </div>
+        <div class="stars" aria-hidden="true">★★★★★</div>
+        <blockquote data-en="The most honest ceviche in Azángaro: fresh fish, perfect tiger's milk and neighborhood warmth. The sweet potato and choclo are outstanding.">“El ceviche más honesto de Azángaro: pescado fresco, leche de tigre perfecta y trato de barrio. El camote y su choclo, de película.”</blockquote>
+        <figcaption><span class="chip" data-en="Tried: Ceviche">Probó: Ceviche</span><span data-en="2 weeks ago">hace 2 semanas</span></figcaption>
+      </figure>
+      <figure class="review reveal">
+        <div class="review-head">
+          <span class="avatar" aria-hidden="true">D</span>
+          <span class="review-who"><b>Diego R.</b><span>Miraflores</span></span>
+          <span class="source">Tripadvisor</span>
+        </div>
+        <div class="stars" aria-hidden="true">★★★★★</div>
+        <blockquote data-en="We stopped on our way to Puno and came back again. The grilled anticuchos and wok lomo saltado are on another level.">“Paramos de pasada camino a Puno y volvimos de regreso. Los anticuchos a la brasa y el lomo saltado al wok son de otro nivel.”</blockquote>
+        <figcaption><span class="chip" data-en="Tried: Anticuchos">Probó: Anticuchos</span><span data-en="1 month ago">hace 1 mes</span></figcaption>
+      </figure>
+      <figure class="review reveal">
+        <div class="review-head">
+          <span class="avatar" aria-hidden="true">A</span>
+          <span class="review-who"><b>Ana P.</b><span>Barcelona</span></span>
+          <span class="source">Google</span>
+        </div>
+        <div class="stars" aria-hidden="true">★★★★★</div>
+        <blockquote data-en="The Andean trout with native potatoes was spectacular — and the suspiro to finish, unforgettable. Puno cooking without pretension, full of flavor.">“La trucha andina con papas nativas estaba espectacular, y el suspiro de cierre ni hablar. Cocina puneña sin poses, con mucho sabor.”</blockquote>
+        <figcaption><span class="chip" data-en="Tried: Andean trout">Probó: Trucha andina</span><span data-en="3 weeks ago">hace 3 semanas</span></figcaption>
+      </figure>
+    </div>
+    <div class="review-cta reveal">
+      <a class="btn-ghost" href="https://www.google.com/search?q=Ramis+restaurante+Az%C3%A1ngaro+Puno" target="_blank" rel="noopener"><span data-en="Leave a Google review">Dejar una reseña en Google</span></a>
+      <a class="btn-ghost" href="https://www.tripadvisor.com.pe/" target="_blank" rel="noopener"><span data-en="See us on Tripadvisor">Vernos en Tripadvisor</span></a>
+    </div>
+  </section>
+
+  <!-- galería -->
+  <section class="section gallery" id="galeria">
+    <div class="section-head reveal">
+      <p class="footer-kicker" data-en="Gallery">Galería</p>
+      <h2 data-en-html="A look <em>inside.</em>">Un vistazo <em>a la casa.</em></h2>
+      <p class="lead" data-en="Azángaro's market, local trout and the highlands around us.">El mercado de Azángaro, la trucha de la zona y el altiplano que nos rodea.</p>
+    </div>
+    <div class="gallery-grid">
+      <button class="gallery-item reveal" type="button" data-img="assets/mercado-andino.webp" aria-label="Ampliar foto del mercado" data-en-aria="Enlarge photo of the market">
+        <img src="assets/mercado-andino-900.webp" srcset="assets/mercado-andino-900.webp 900w, assets/mercado-andino.webp 1344w" sizes="(max-width:800px) 100vw, 33vw" alt="Puestos del mercado de Azángaro con papas nativas, quinua, ajíes y tejidos andinos" loading="lazy">
+        <span class="cap" data-en="Azángaro's market">El mercado de Azángaro</span>
+      </button>
+      <button class="gallery-item reveal" type="button" data-img="assets/trucha-andina.webp" aria-label="Ampliar foto de la trucha andina" data-en-aria="Enlarge photo of the Andean trout">
+        <img src="assets/trucha-andina-900.webp" srcset="assets/trucha-andina-900.webp 900w, assets/trucha-andina.webp 1344w" sizes="(max-width:800px) 100vw, 33vw" alt="Trucha andina a la parrilla con papas nativas, quinua y salsa de huacatay" loading="lazy">
+        <span class="cap" data-en="Andean trout">Trucha andina</span>
+      </button>
+      <button class="gallery-item reveal" type="button" data-img="assets/laguna-arapa.webp" aria-label="Ampliar foto de la laguna de Arapa" data-en-aria="Enlarge photo of Arapa Lagoon">
+        <img src="assets/laguna-arapa-900.webp" srcset="assets/laguna-arapa-900.webp 900w, assets/laguna-arapa.webp 1344w" sizes="(max-width:800px) 100vw, 33vw" alt="Atardecer en la laguna de Arapa, en el altiplano puneño" loading="lazy">
+        <span class="cap" data-en="Arapa Lagoon">Laguna de Arapa</span>
+      </button>
+    </div>
+  </section>
+</main>
+
+<nav class="dock" aria-label="Categorías del menú">
+  <button type="button" data-go="cancacho" class="active">Cancacho</button>
+  <button type="button" data-go="ceviche">Ceviche</button>
+  <button type="button" data-go="anticuchos">Anticuchos</button>
+  <button type="button" data-go="lomo">Lomo saltado</button>
+</nav>
+
+<div class="toast" id="toast" role="status" aria-live="polite">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+  <span id="toastText">Agregado a la bolsa</span>
+</div>
+
+<dialog class="modal" id="reserva" aria-labelledby="reservaTitle">
+  <div class="modal-inner">
+    <button type="button" class="modal-close" aria-label="Cerrar" data-en-aria="Close">✕</button>
+    <p class="footer-kicker" data-en="Reservations">Reservas</p>
+    <h3 id="reservaTitle" data-en="Book your table">Reserva tu mesa</h3>
+    <p class="sub" data-en="Azángaro, Puno · Tue–Sun, 12:00 – 23:00">Azángaro, Puno · Mar–Dom, 12:00 – 23:00</p>
+    <form id="reservaForm">
+      <label><span data-en="Name">Nombre</span>
+        <input name="nombre" type="text" placeholder="Tu nombre" data-en-placeholder="Your name" autocomplete="name" required>
+      </label>
+      <div class="form-row">
+        <label><span data-en="Date">Fecha</span>
+          <input name="fecha" type="date" required>
+        </label>
+        <label><span data-en="Time">Hora</span>
+          <select name="hora">
+            <option>12:00</option><option>13:00</option><option>14:00</option>
+            <option>15:00</option><option>16:00</option><option>17:00</option>
+            <option>18:00</option><option selected>19:00</option><option>20:00</option>
+            <option>21:00</option><option>22:00</option>
+          </select>
+        </label>
+        <label><span data-en="People">Personas</span>
+          <select name="personas">
+            <option>1</option><option>2</option><option>3</option><option>4</option>
+            <option>5</option><option>6</option><option>7</option><option>8</option>
+            <option data-en="9+">9 a más</option>
+          </select>
+        </label>
+      </div>
+      <button class="btn-solid" type="submit">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-8.4 8.4c-1.5 0-2.9-.4-4.1-1.1L3 20l1.2-5.4a8.4 8.4 0 1 1 16.8-3.1Z"/><path d="M8.8 9.2c0 3.3 2.7 6 6 6 .5 0 1-.4 1-.9v-1.1l-2-.8-.9 1a5.6 5.6 0 0 1-2.3-2.3l1-.9-.8-2H9.7c-.5 0-.9.5-.9 1Z"/></svg>
+        <span data-en="Book via WhatsApp">Reservar por WhatsApp</span>
+      </button>
+      <a class="alt" href="mailto:reservas@ramis.pe" data-en="or email us at reservas@ramis.pe">o escríbenos a reservas@ramis.pe</a>
+    </form>
+  </div>
+</dialog>
+
+<dialog class="lightbox" id="lightbox" aria-label="Imagen ampliada" data-en-aria="Enlarged image">
+  <button type="button" class="modal-close" aria-label="Cerrar" data-en-aria="Close">✕</button>
+  <img id="lightboxImg" src="" alt="">
+</dialog>
+
+<footer id="visita">
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>Azángaro · Perú</span><span>✦</span><span data-en="Fire, ají and altitude">Fuego, ají y altura</span><span>✦</span><span>14° 55′ S 70° 12′ O</span><span>✦</span><span data-en="From the market to your table">Del mercado a la mesa</span><span>✦</span>
+      <span>Azángaro · Perú</span><span>✦</span><span data-en="Fire, ají and altitude">Fuego, ají y altura</span><span>✦</span><span>14° 55′ S 70° 12′ O</span><span>✦</span><span data-en="From the market to your table">Del mercado a la mesa</span><span>✦</span>
+    </div>
+  </div>
+  <div class="footer-grid">
+    <div>
+      <p class="footer-kicker">Ramis</p>
+      <h2 data-en-html="Peru on<br><em>the table.</em>">Perú en<br><em>la mesa.</em></h2>
+      <p data-en="Peruvian market cooking in Azángaro, Puno. From the market to the wok, no shortcuts.">Cocina peruana de mercado en Azángaro, Puno. Del mercado al wok, sin atajos.</p>
+      <p data-en-html='<a href="#carta">See the menu</a> · <a href="#nosotros">About</a> · <a href="#galeria">Gallery</a> · <a href="#resenas">Reviews</a>'><a href="#carta">Ver la carta</a> · <a href="#nosotros">Nosotros</a> · <a href="#galeria">Galería</a> · <a href="#resenas">Reseñas</a></p>
+    </div>
+    <div>
+      <p class="footer-kicker" data-en="Visit">Visita</p>
+      <p data-en-html="Jr. Lima 358<br>Azángaro, Puno<br>Tue–Sun · 12:00 – 23:00">Jr. Lima 358<br>Azángaro, Puno<br>Mar–Dom · 12:00 – 23:00</p>
+    </div>
+    <div>
+      <p class="footer-kicker" data-en="Contact">Contacto</p>
+      <p><a href="mailto:hola@ramis.pe">hola@ramis.pe</a><br><a href="tel:+5115550158">+51 1 555 0158</a><br><a href="https://wa.me/5115550158" target="_blank" rel="noopener">WhatsApp</a> · <a href="#" data-open-reserva><span data-en="Book a table">Reservar mesa</span></a></p>
+    </div>
+  </div>
+  <div class="map-wrap">
+    <iframe class="map" title="Mapa: Jr. Lima 358, Azángaro, Puno" loading="lazy"
+      src="https://www.openstreetmap.org/export/embed.html?bbox=-70.2120%2C-14.9240%2C-70.1720%2C-14.9040&amp;layer=mapnik&amp;marker=-14.9140%2C-70.1920"></iframe>
+  </div>
+  <div class="map-links">
+    <a href="https://www.google.com/maps/search/?api=1&amp;query=-14.9140,-70.1920" target="_blank" rel="noopener" data-en="Open in Google Maps">Abrir en Google Maps</a>
+    <a href="https://waze.com/ul?ll=-14.9140,-70.1920&amp;navigate=yes" target="_blank" rel="noopener">Waze</a>
+    <a href="#" data-open-reserva><span data-en="Book a table">Reservar mesa</span></a>
+  </div>
+  <div class="footer-extra">
+    <div class="socials">
+      <a href="https://www.instagram.com/ramis" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.tiktok.com/@ramis" target="_blank" rel="noopener">TikTok</a>
+      <a href="https://www.facebook.com/ramis" target="_blank" rel="noopener">Facebook</a>
+      <button id="shareBtn" type="button" data-en="Share">Compartir</button>
+    </div>
+    <div class="pay" aria-label="Medios de pago">
+      <span>Visa</span><span>Mastercard</span><span>Yape</span><span>Plin</span>
+    </div>
+  </div>
+  <div class="baseline">
+    <span>© 2026 Ramis · Azángaro, Puno</span>
+    <span data-en="Made with ají and patience">Hecho con ají y paciencia</span>
+  </div>
+  <p class="credits" data-en-html='Dish photos generated with AI (Gemini) · Map: © <a href="https://www.openstreetmap.org" target="_blank" rel="noopener">OpenStreetMap</a> contributors'>Fotografías de platos generadas con IA (Gemini) · Mapa: © colaboradores de <a href="https://www.openstreetmap.org" target="_blank" rel="noopener">OpenStreetMap</a></p>
+</footer>
+
+<script>
+  const $ = (s, c = document) => c.querySelector(s);
+  const $$ = (s, c = document) => [...c.querySelectorAll(s)];
+
+  /* header al hacer scroll */
+  const header = $('header');
+  const onScroll = () => header.classList.toggle('scrolled', window.scrollY > 24);
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* revelado de platos */
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('in');
+        $$('.dock button').forEach(b => b.classList.toggle('active', b.dataset.go === e.target.dataset.dock));
+      }
+    });
+  }, { threshold: 0.25 });
+  $$('.dish').forEach(d => io.observe(d));
+
+  /* navegación */
+  const go = id => document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
+  $$('.dock button').forEach(b => b.addEventListener('click', () => go(b.dataset.go)));
+  $$('.next').forEach(b => b.addEventListener('click', () => {
+    b.hasAttribute('data-top') ? window.scrollTo({ top: 0, behavior: 'smooth' }) : go(b.dataset.next);
+  }));
+
+  /* cantidad */
+  let qty = 1;
+  const qtyVal = $('#qtyVal');
+  $$('#ceviche .qty button').forEach(b => b.addEventListener('click', () => {
+    qty = Math.max(1, Math.min(9, qty + Number(b.dataset.delta)));
+    qtyVal.textContent = qty;
+  }));
+
+  /* sabores */
+  let flavor = 'Ají amarillo';
+  $$('.flavor').forEach(b => b.addEventListener('click', () => {
+    $$('.flavor').forEach(x => x.classList.remove('active'));
+    b.classList.add('active');
+    flavor = b.dataset.flavor;
+  }));
+
+  /* bolsa */
+  const cart = new Map();
+  const bagCount = $('#bagCount');
+  const cartEl = $('#cart');
+  const cartLines = $('#cartLines');
+  const cartEmpty = $('#cartEmpty');
+  const cartTotal = $('#cartTotal');
+  const cartWa = $('#cartWa');
+  const cartClear = $('#cartClear');
+  const cartSummary = $('#cartSummary');
+  const cartSubtotal = $('#cartSubtotal');
+  const cartDelivery = $('#cartDelivery');
+  const deliveryNote = $('#deliveryNote');
+  const coMethod = $('#coMethod');
+  const coDireccion = $('#coDireccion');
+  const addressWrap = $('#addressWrap');
+  const DELIVERY_FEE = 8, FREE_DELIVERY_FROM = 120, CART_KEY = 'ramis-cart-v1';
+
+  try {
+    const saved = JSON.parse(localStorage.getItem(CART_KEY) || '[]');
+    if (Array.isArray(saved)) saved.forEach(it => {
+      if (it && it.id && it.price > 0 && it.qty > 0)
+        cart.set(it.id, { id: it.id, nameEs: it.nameEs || it.id, nameEn: it.nameEn || it.nameEs || it.id, price: it.price, qty: Math.min(20, it.qty) });
+    });
+  } catch {}
+
+  const slugify = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+  const itemName = it => lang === 'en' && it.nameEn ? it.nameEn : it.nameEs;
+
+  function totals() {
+    let subtotal = 0, count = 0;
+    cart.forEach(it => { subtotal += it.qty * it.price; count += it.qty; });
+    const method = coMethod.value;
+    const fee = method === 'delivery' && cart.size && subtotal < FREE_DELIVERY_FROM ? DELIVERY_FEE : 0;
+    return { subtotal, count, fee, total: subtotal + fee, method };
+  }
+
+  function saveCart() {
+    try { localStorage.setItem(CART_KEY, JSON.stringify([...cart.values()])); } catch {}
+  }
+
+  function renderCart() {
+    cartLines.innerHTML = '';
+    const { subtotal, count, fee, total, method } = totals();
+    cart.forEach(it => {
+      const display = itemName(it);
+      const li = document.createElement('li');
+      li.innerHTML = `<span class="li-name"><b>${display}</b></span><span class="mini-qty"><button type="button" data-action="dec" data-id="${it.id}" aria-label="${lang === 'en' ? 'Less' : 'Menos'}">−</button><span>${it.qty}</span><button type="button" data-action="inc" data-id="${it.id}" aria-label="${lang === 'en' ? 'More' : 'Más'}">+</button></span><span class="li-price">S/ ${it.qty * it.price}</span><button type="button" class="li-remove" data-action="remove" data-id="${it.id}" aria-label="${lang === 'en' ? 'Remove' : 'Quitar'} ${display}">✕</button>`;
+      cartLines.appendChild(li);
+    });
+    cartEmpty.style.display = cart.size ? 'none' : '';
+    cartSummary.hidden = cart.size === 0;
+    cartClear.hidden = cart.size === 0;
+    cartSubtotal.textContent = 'S/ ' + subtotal;
+    cartDelivery.textContent = method === 'delivery' && fee === 0 && cart.size ? (lang === 'en' ? 'Free' : 'Gratis') : 'S/ ' + fee;
+    deliveryNote.hidden = !(method === 'delivery' && cart.size && fee > 0);
+    if (!deliveryNote.hidden)
+      deliveryNote.textContent = lang === 'en'
+        ? `Add S/ ${FREE_DELIVERY_FROM - subtotal} more for free delivery`
+        : `Agrega S/ ${FREE_DELIVERY_FROM - subtotal} más para delivery gratis`;
+    cartTotal.textContent = 'S/ ' + total;
+    cartWa.disabled = cart.size === 0;
+    bagCount.textContent = count;
+    bagCount.classList.remove('bump'); void bagCount.offsetWidth; bagCount.classList.add('bump');
+  }
+
+  let toastTimer;
+  function toast(msg) {
+    $('#toastText').textContent = msg;
+    const t = $('#toast');
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => t.classList.remove('show'), 2400);
+  }
+
+  function addToBag(id, nameEs, nameEn, price, n = 1) {
+    const it = cart.get(id) || { id, nameEs, nameEn: nameEn || nameEs, price, qty: 0 };
+    it.qty = Math.min(20, it.qty + n);
+    cart.set(id, it);
+    saveCart();
+    renderCart();
+    toast(tr().addedToBag(lang === 'en' && it.nameEn ? it.nameEn : nameEs, n));
+  }
+
+  $('#addCeviche').addEventListener('click', () => addToBag('ceviche', 'El Ceviche', 'The Ceviche', 52, qty));
+  $('#addLomo').addEventListener('click', () => {
+    const flavorEn = { 'Ají amarillo': 'Yellow chili', 'Ají panca': 'Panca chili', 'Rocoto': 'Rocoto' }[flavor] || flavor;
+    addToBag('lomo-saltado-' + slugify(flavor), `El Wok Criollo · ${flavor}`, `The Wok Criollo · ${flavorEn}`, 58);
+  });
+  $$('.add').forEach(b => {
+    if (b.id) return;
+    b.addEventListener('click', () => addToBag(b.dataset.id || slugify(b.dataset.name), b.dataset.name, b.dataset.enName || b.dataset.name, Number(b.dataset.price)));
+  });
+
+  function setCartOpen(open, returnFocus = false) {
+    cartEl.classList.toggle('open', open);
+    $('#bagBtn').setAttribute('aria-expanded', String(open));
+    if (open) $('#cartClose').focus({ preventScroll: true });
+    else if (returnFocus) $('#bagBtn').focus({ preventScroll: true });
+  }
+  $('#bagBtn').addEventListener('click', (e) => {
+    e.stopPropagation();
+    setCartOpen(!cartEl.classList.contains('open'));
+  });
+  $('#cartClose').addEventListener('click', () => setCartOpen(false, true));
+  document.addEventListener('click', (e) => {
+    if (cartEl.classList.contains('open') && !cartEl.contains(e.target) && !e.target.closest('#bagBtn'))
+      setCartOpen(false);
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && cartEl.classList.contains('open')) setCartOpen(false, true);
+  });
+
+  cartLines.addEventListener('click', (e) => {
+    const btn = e.target.closest('button[data-action]');
+    if (!btn || !cart.has(btn.dataset.id)) return;
+    const it = cart.get(btn.dataset.id);
+    if (btn.dataset.action === 'inc') it.qty = Math.min(20, it.qty + 1);
+    else if (btn.dataset.action === 'dec') { it.qty -= 1; if (it.qty <= 0) cart.delete(btn.dataset.id); }
+    else if (btn.dataset.action === 'remove') cart.delete(btn.dataset.id);
+    saveCart();
+    renderCart();
+  });
+  cartClear.addEventListener('click', () => {
+    cart.clear();
+    saveCart();
+    renderCart();
+    toast(tr().bagCleared);
+  });
+  coMethod.addEventListener('change', () => {
+    const isDelivery = coMethod.value === 'delivery';
+    addressWrap.hidden = !isDelivery;
+    coDireccion.required = isDelivery;
+    renderCart();
+  });
+
+  /* micro-feedback del botón */
+  $$('.add').forEach(b => b.addEventListener('click', () => {
+    b.classList.add('added');
+    setTimeout(() => b.classList.remove('added'), 900);
+  }));
+
+  /* reservas */
+  const reserva = $('#reserva');
+  const fechaInput = reserva.querySelector('input[name="fecha"]');
+  fechaInput.min = new Date().toISOString().slice(0, 10);
+  $$('[data-open-reserva]').forEach(el => el.addEventListener('click', (e) => {
+    e.preventDefault();
+    reserva.showModal();
+  }));
+  $('.modal-close', reserva).addEventListener('click', () => reserva.close());
+  reserva.addEventListener('click', (e) => { if (e.target === reserva) reserva.close(); });
+  $('#reservaForm').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const f = new FormData(e.target);
+    const t = tr();
+    const fecha = new Date(f.get('fecha') + 'T12:00:00').toLocaleDateString(lang === 'en' ? 'en-US' : 'es-PE', { weekday: 'long', day: 'numeric', month: 'long' });
+    const text = `${t.reserveIntro}\n• ${t.name}: ${f.get('nombre')}\n• ${t.date}: ${fecha}\n• ${t.time}: ${f.get('hora')}\n• ${t.people}: ${f.get('personas')}`;
+    window.open(`https://wa.me/5115550158?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+    reserva.close();
+  });
+
+  /* pedido por whatsapp */
+  $('#checkoutForm').addEventListener('submit', (e) => {
+    e.preventDefault();
+    if (!cart.size) return;
+    const f = new FormData(e.target);
+    const t = tr();
+    const { subtotal, fee, total, method } = totals();
+    const payMap = { efectivo: t.cash, 'yape-plin': 'Yape / Plin', tarjeta: t.card };
+    const lines = [...cart.values()].map(it => `• ${itemName(it)} × ${it.qty} — S/ ${it.qty * it.price}`);
+    const parts = [
+      t.orderIntro,
+      `• ${t.name}: ${f.get('nombre')}`,
+      `• ${t.phone}: ${f.get('telefono')}`,
+      `• ${t.method}: ${method === 'delivery' ? t.delivery : t.pickup}`,
+      `• ${t.payment}: ${payMap[f.get('pago')] || f.get('pago')}`
+    ];
+    if (method === 'delivery')
+      parts.push(`• ${t.address}: ${f.get('direccion') || '-'}${f.get('distrito') ? ' (' + f.get('distrito') + ')' : ''}`);
+    if (f.get('notas')) parts.push(`• ${t.notes}: ${f.get('notas')}`);
+    parts.push(...lines, `${t.subtotal}: S/ ${subtotal}`, `${t.delivery}: ${fee === 0 ? (t.free) : 'S/ ' + fee}`, `${t.total}: S/ ${total}`);
+    window.open(`https://wa.me/5115550158?text=${encodeURIComponent(parts.join('\n'))}`, '_blank', 'noopener');
+  });
+
+  /* revelado de secciones */
+  const io2 = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('in');
+        io2.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.15 });
+  $$('.reveal').forEach(r => io2.observe(r));
+
+  /* compartir */
+  $('#shareBtn').addEventListener('click', async () => {
+    const data = { title: 'RAMIS', text: 'Cocina peruana de mercado en Azángaro, Puno', url: location.href };
+    if (navigator.share) {
+      try { await navigator.share(data); } catch {}
+    } else {
+      try { await navigator.clipboard.writeText(location.href); toast(tr().linkCopied); }
+      catch { toast(location.href); }
+    }
+  });
+
+  /* lightbox de la galería */
+  const lightbox = $('#lightbox');
+  $$('.gallery-item').forEach(b => b.addEventListener('click', () => {
+    $('#lightboxImg').src = b.dataset.img;
+    $('#lightboxImg').alt = b.querySelector('img').alt;
+    lightbox.showModal();
+  }));
+  lightbox.addEventListener('click', (e) => {
+    if (e.target === lightbox || e.target.classList.contains('modal-close')) lightbox.close();
+  });
+
+  /* idioma ES / EN */
+  const langBtn = $('#langBtn');
+  let lang = localStorage.getItem('ramis-lang') || 'es';
+  const I18N = {
+    es: {
+      addedToBag: (n, q) => `${n} agregado${q > 1 ? ' × ' + q : ''} a la bolsa`,
+      linkCopied: 'Enlace copiado',
+      bagCleared: 'Bolsa vaciada',
+      reserveIntro: 'Hola Ramis 👋 Quiero reservar una mesa:',
+      orderIntro: 'Hola Ramis 👋 Quiero hacer un pedido:',
+      name: 'Nombre', date: 'Fecha', time: 'Hora', people: 'Personas', total: 'Total',
+      phone: 'Teléfono', method: 'Modalidad', pickup: 'Recojo en local', delivery: 'Delivery',
+      payment: 'Pago', cash: 'Efectivo', card: 'Tarjeta', address: 'Dirección', notes: 'Notas',
+      subtotal: 'Subtotal', free: 'Gratis'
+    },
+    en: {
+      addedToBag: (n, q) => `${n} added${q > 1 ? ' × ' + q : ''} to the bag`,
+      linkCopied: 'Link copied',
+      bagCleared: 'Bag cleared',
+      reserveIntro: 'Hi Ramis 👋 I would like to book a table:',
+      orderIntro: 'Hi Ramis 👋 I would like to order:',
+      name: 'Name', date: 'Date', time: 'Time', people: 'People', total: 'Total',
+      phone: 'Phone', method: 'Method', pickup: 'Pickup', delivery: 'Delivery',
+      payment: 'Payment', cash: 'Cash', card: 'Card', address: 'Address', notes: 'Notes',
+      subtotal: 'Subtotal', free: 'Free'
+    }
+  };
+  const tr = () => I18N[lang];
+
+  function applyLang(l) {
+    lang = l;
+    document.documentElement.lang = l;
+    document.title = l === 'en' ? 'RAMIS — Menu' : 'RAMIS — Menú';
+    const metaDesc = l === 'en'
+      ? 'Ramis · Peruvian market cuisine. Ceviche, anticuchos and lomo saltado.'
+      : 'Ramis · Cocina peruana de mercado. Ceviche, anticuchos y lomo saltado.';
+    const metaOgDesc = l === 'en'
+      ? 'Peruvian market cuisine: ceviche, anticuchos and lomo saltado over fire.'
+      : 'Cocina peruana de mercado: ceviche, anticuchos y lomo saltado al fuego.';
+    document.querySelector('meta[name="description"]').setAttribute('content', metaDesc);
+    document.querySelector('meta[property="og:description"]').setAttribute('content', metaOgDesc);
+    document.querySelector('meta[property="og:title"]').setAttribute('content', document.title);
+    document.querySelector('meta[name="twitter:title"]').setAttribute('content', document.title);
+    document.querySelector('meta[name="twitter:description"]').setAttribute('content', metaOgDesc);
+    const vSrc = document.querySelector('#heroVideo source');
+    if (vSrc) {
+      vSrc.src = l === 'en' ? 'assets/presentacion-en.mp4' : 'assets/presentacion.mp4';
+      const hv = document.getElementById('heroVideo');
+      if (hv) { hv.load(); hv.play().catch(() => {}); }
+    }
+    $$('[data-en]').forEach(el => {
+      if (!el.dataset.es) el.dataset.es = el.textContent;
+      el.textContent = l === 'en' ? el.dataset.en : el.dataset.es;
+    });
+    $$('[data-en-html]').forEach(el => {
+      if (!el.dataset.esHtml) el.dataset.esHtml = el.innerHTML;
+      el.innerHTML = l === 'en' ? el.dataset.enHtml : el.dataset.esHtml;
+    });
+    $$('[data-en-aria]').forEach(el => {
+      if (!el.dataset.esAria) el.dataset.esAria = el.getAttribute('aria-label') || '';
+      el.setAttribute('aria-label', l === 'en' ? el.dataset.enAria : el.dataset.esAria);
+    });
+    $$('[data-en-placeholder]').forEach(el => {
+      if (!el.dataset.esPlaceholder) el.dataset.esPlaceholder = el.placeholder;
+      el.placeholder = l === 'en' ? el.dataset.enPlaceholder : el.dataset.esPlaceholder;
+    });
+    langBtn.textContent = l === 'en' ? 'ES' : 'EN';
+    langBtn.setAttribute('aria-label', l === 'en' ? 'Cambiar idioma' : 'Switch language');
+    renderCart();
+    localStorage.setItem('ramis-lang', l);
+  }
+  langBtn.addEventListener('click', () => applyLang(lang === 'es' ? 'en' : 'es'));
+  applyLang(lang);
+
+  /* agregar desde la carta */
+  $$('.item-add').forEach(b => b.addEventListener('click', () => {
+    addToBag(b.dataset.id || slugify(b.dataset.name), b.dataset.name, b.dataset.enName || b.dataset.name, Number(b.dataset.price));
+    b.classList.add('added');
+    setTimeout(() => b.classList.remove('added'), 900);
+  }));
+
+  /* video de presentación: respetar movimiento reducido */
+  const heroVideo = $('#heroVideo');
+  if (heroVideo && matchMedia('(prefers-reduced-motion: reduce)').matches) heroVideo.remove();
+
+  /* pantalla de carga: se va volando a la esquina al primer scroll */
+  const splash = $('#splash');
+  const splashMark = $('.splash-mark', splash);
+  const headerMark = $('.brand-mark');
+  let splashDone = false;
+  if (splash && matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    splash.remove();
+    document.documentElement.classList.remove('splash-lock');
+  } else if (splash) {
+    const dismissSplash = () => {
+      if (splashDone) return;
+      splashDone = true;
+      const r1 = splashMark.getBoundingClientRect();
+      const r2 = headerMark.getBoundingClientRect();
+      splashMark.style.transformOrigin = 'top left';
+      splashMark.style.transition = 'transform .85s cubic-bezier(.22,.8,.24,1)';
+      splashMark.style.transform = `translate(${r2.left - r1.left}px, ${r2.top - r1.top}px) scale(${r2.width / r1.width})`;
+      $$('.splash-name, .splash-slogan, .splash-hint').forEach(el => {
+        el.style.transition = 'opacity .35s ease, transform .35s ease';
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(-10px)';
+      });
+      splash.style.transition = 'opacity .55s ease .5s';
+      splash.style.opacity = '0';
+      setTimeout(() => {
+        splash.remove();
+        document.documentElement.classList.remove('splash-lock');
+      }, 1100);
+    };
+    addEventListener('wheel', dismissSplash, { passive: true });
+    addEventListener('touchmove', dismissSplash, { passive: true });
+    addEventListener('keydown', (e) => {
+      if (['ArrowDown', 'PageDown', ' ', 'Enter'].includes(e.key)) dismissSplash();
+    });
+    splash.addEventListener('click', dismissSplash);
+  }
+</script>
+</body>
+</html>
