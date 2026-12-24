@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://leche-de-monja.github.io/ramis/sitemap.xml
+Sitemap: https://leche-de-monja.github.io/nathancarrizales/sitemap.xml
