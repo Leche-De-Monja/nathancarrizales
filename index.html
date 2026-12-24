@@ -676,7 +676,8 @@
     .special-tag{top:6rem}
     .next{bottom:8rem;width:3rem;height:3rem}
     .dock button{padding:.62rem .7rem;font-size:.55rem;letter-spacing:.12em}
-    .dock{bottom:.85rem;width:calc(100vw - 1.5rem);justify-content:space-between}
+    .dock{bottom:.85rem;width:calc(100vw - 1.5rem);justify-content:flex-start;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+    .dock::-webkit-scrollbar{display:none}
     .footer-grid{grid-template-columns:1fr;gap:2.5rem}
     .toast{left:var(--pad);right:var(--pad);bottom:5.4rem;justify-content:center}
     .section{padding:4.5rem var(--pad)}
@@ -1274,7 +1275,6 @@
     <span>© 2026 Ramis · Azángaro, Puno</span>
     <span data-en="Made with ají and patience">Hecho con ají y paciencia</span>
   </div>
-  <p class="credits" data-en-html='Dish photos generated with AI (Gemini) · Map: © <a href="https://www.openstreetmap.org" target="_blank" rel="noopener">OpenStreetMap</a> contributors'>Fotografías de platos generadas con IA (Gemini) · Mapa: © colaboradores de <a href="https://www.openstreetmap.org" target="_blank" rel="noopener">OpenStreetMap</a></p>
 </footer>
 
 <script>
@@ -1293,6 +1293,10 @@
       if (e.isIntersecting) {
         e.target.classList.add('in');
         $$('.dock button').forEach(b => b.classList.toggle('active', b.dataset.go === e.target.dataset.dock));
+        const activeBtn = $('.dock button.active');
+        const dock = $('.dock');
+        if (activeBtn && dock && dock.scrollWidth > dock.clientWidth)
+          dock.scrollTo({ left: activeBtn.offsetLeft - dock.offsetLeft - 12, behavior: 'smooth' });
       }
     });
   }, { threshold: 0.25 });
